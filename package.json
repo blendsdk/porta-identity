@@ -106,7 +106,7 @@
     "typescript-eslint": "8.72.2",
     "vitepress": "1.6.4",
     "vitepress-plugin-mermaid": "2.0.17",
-    "vitest": "4.1.11",
+    "vitest": "5.1.2",
     "yaml": "^2.9.1",
     "zod": "4.6.7"
   },
